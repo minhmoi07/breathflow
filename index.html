@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="BreathFlow — Website hướng dẫn hít thở thư giãn tối giản với vòng tròn ánh sáng và không gian thiên nhiên dịu mắt.">
+  <meta name="theme-color" content="#091d1d">
+  <title>BreathFlow — Hướng dẫn hít thở thư giãn</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='45%25' r='55%25'%3E%3Cstop offset='0%25' stop-color='%239cf0d4'/%3E%3Cstop offset='55%25' stop-color='%233eb999'/%3E%3Cstop offset='100%25' stop-color='%23102f30'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307191a'/%3E%3Ccircle cx='32' cy='32' r='22' fill='url(%23g)' opacity='0.88'/%3E%3Cpath d='M32 18c8 5 11 13 8 21-4 4-9 6-14 5 1-8 0-16 6-26Z' fill='%2308201f' opacity='0.55'/%3E%3Cpath d='M32 18c-3 9-6 18-6 26' stroke='%23d8fff0' stroke-width='2' stroke-linecap='round' opacity='0.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <!-- Khung nền thiên nhiên: ánh sáng rừng đêm và cành lá nhẹ nhàng -->
+  <div class="botanical-backdrop" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-violet"></div>
+    <div class="ambient-glow ambient-glow-jade"></div>
+    <div class="ambient-glow ambient-glow-aqua"></div>
+
+    <!-- Nhánh khuynh diệp góc trên trái -->
+    <svg class="foliage foliage-tl" viewBox="0 0 360 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="leafGradTL" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#8de6c6" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#226862" stop-opacity="0.06"/>
+        </linearGradient>
+        <linearGradient id="leafGradTLSoft" x1="15%" y1="0%" x2="85%" y2="100%">
+          <stop offset="0%" stop-color="#7fd6bc" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#2c305e" stop-opacity="0.04"/>
+        </linearGradient>
+      </defs>
+      <path d="M-18 -14C34 52 94 114 166 172C206 205 246 232 288 250" stroke="#96e6cb" stroke-opacity="0.24" stroke-width="2" stroke-linecap="round"/>
+      <path d="M40 34C62 12 104 4 128 24C108 50 72 58 40 34Z" fill="url(#leafGradTL)"/>
+      <path d="M28 60C8 86 8 122 30 144C56 122 56 84 28 60Z" fill="url(#leafGradTLSoft)"/>
+      <path d="M84 82C112 58 158 58 182 82C154 108 112 110 84 82Z" fill="url(#leafGradTL)"/>
+      <path d="M74 108C46 134 40 178 62 206C92 184 98 140 74 108Z" fill="url(#leafGradTL)"/>
+      <path d="M138 138C170 118 214 124 234 152C202 174 160 168 138 138Z" fill="url(#leafGradTLSoft)"/>
+      <path d="M136 158C114 188 114 230 140 256C166 230 166 188 136 158Z" fill="url(#leafGradTL)"/>
+      <path d="M198 192C228 176 266 184 284 210C254 228 218 220 198 192Z" fill="url(#leafGradTL)"/>
+      <path d="M204 206C190 232 194 266 218 286C236 262 232 228 204 206Z" fill="url(#leafGradTLSoft)"/>
+      <path d="M260 236C278 224 304 226 318 242C298 258 274 256 260 236Z" fill="url(#leafGradTL)"/>
+    </svg>
+
+    <!-- Cành lá góc trên phải -->
+    <svg class="foliage foliage-tr" viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="leafGradTR" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#a1e9d2" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#3c3770" stop-opacity="0.06"/>
+        </linearGradient>
+      </defs>
+      <path d="M356 -12C302 48 248 114 198 188C178 218 160 246 146 276" stroke="#9be7d0" stroke-opacity="0.2" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M298 44C266 26 228 32 210 56C238 78 276 74 298 44Z" fill="url(#leafGradTR)"/>
+      <path d="M286 78C314 102 320 140 302 166C274 146 266 108 286 78Z" fill="url(#leafGradTR)" opacity="0.8"/>
+      <path d="M244 114C208 98 168 110 152 138C184 156 224 146 244 114Z" fill="url(#leafGradTR)"/>
+      <path d="M234 144C256 172 254 212 232 234C206 208 208 170 234 144Z" fill="url(#leafGradTR)" opacity="0.72"/>
+      <path d="M192 192C160 182 126 196 114 222C144 236 178 224 192 192Z" fill="url(#leafGradTR)"/>
+      <path d="M174 228C188 250 184 278 164 296C148 274 152 246 174 228Z" fill="url(#leafGradTR)" opacity="0.75"/>
+    </svg>
+
+    <!-- Lá dương xỉ góc dưới trái -->
+    <svg class="foliage foliage-bl" viewBox="0 0 380 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="leafGradBL" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#194d4c" stop-opacity="0.46"/>
+          <stop offset="60%" stop-color="#4fc6a4" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#a8f3d9" stop-opacity="0.1"/>
+        </linearGradient>
+      </defs>
+      <path d="M-20 356C38 292 108 232 196 184C244 158 290 138 336 124" stroke="#85e1c2" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+      <path d="M26 300C12 258 22 212 52 188C72 224 62 272 26 300Z" fill="url(#leafGradBL)"/>
+      <path d="M56 286C88 308 134 308 162 284C132 256 88 256 56 286Z" fill="url(#leafGradBL)" opacity="0.82"/>
+      <path d="M88 248C78 206 94 162 126 142C142 180 126 226 88 248Z" fill="url(#leafGradBL)"/>
+      <path d="M120 232C154 252 198 248 224 222C194 198 152 200 120 232Z" fill="url(#leafGradBL)" opacity="0.85"/>
+      <path d="M158 204C154 166 172 130 202 114C212 150 194 186 158 204Z" fill="url(#leafGradBL)"/>
+      <path d="M188 188C220 202 258 196 280 172C252 154 214 158 188 188Z" fill="url(#leafGradBL)" opacity="0.78"/>
+      <path d="M236 164C238 132 254 106 278 96C284 126 266 152 236 164Z" fill="url(#leafGradBL)"/>
+      <path d="M266 148C294 156 322 148 338 128C314 116 286 124 266 148Z" fill="url(#leafGradBL)" opacity="0.7"/>
+    </svg>
+
+    <!-- Cành lá mềm góc dưới phải -->
+    <svg class="foliage foliage-br" viewBox="0 0 380 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="leafGradBR" x1="100%" y1="100%" x2="0%" y2="0%">
+          <stop offset="0%" stop-color="#194449" stop-opacity="0.45"/>
+          <stop offset="62%" stop-color="#48b9a0" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#9cf0d4" stop-opacity="0.08"/>
+        </linearGradient>
+      </defs>
+      <path d="M398 354C334 282 264 216 178 158C136 130 94 108 54 92" stroke="#8adfc4" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+      <path d="M332 292C350 250 340 202 310 176C290 214 298 262 332 292Z" fill="url(#leafGradBR)"/>
+      <path d="M300 264C266 288 220 288 192 262C224 234 268 236 300 264Z" fill="url(#leafGradBR)" opacity="0.82"/>
+      <path d="M262 222C274 180 260 136 228 116C210 154 226 200 262 222Z" fill="url(#leafGradBR)"/>
+      <path d="M226 196C192 216 150 210 124 182C154 160 198 164 226 196Z" fill="url(#leafGradBR)" opacity="0.8"/>
+      <path d="M188 164C194 128 180 94 152 78C138 112 154 148 188 164Z" fill="url(#leafGradBR)"/>
+      <path d="M154 142C126 154 92 146 74 124C98 106 132 114 154 142Z" fill="url(#leafGradBR)" opacity="0.72"/>
+      <path d="M116 118C114 90 98 68 74 58C70 84 86 108 116 118Z" fill="url(#leafGradBR)" opacity="0.65"/>
+    </svg>
+
+    <!-- Hạt sáng rất dịu như sương đêm -->
+    <span class="mist-mote mote-1"></span>
+    <span class="mist-mote mote-2"></span>
+    <span class="mist-mote mote-3"></span>
+    <span class="mist-mote mote-4"></span>
+  </div>
+
+  <!-- Giao diện chính -->
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="18" cy="18" r="16" stroke="rgba(156, 240, 212, 0.36)" stroke-width="1.4"/>
+          <circle cx="18" cy="18" r="10.5" fill="rgba(79, 209, 165, 0.16)"/>
+          <path d="M18 9.5C22.8 12.6 24.8 17.6 22.8 22.5C20.2 24.8 16.8 25.8 13.8 25.2C14.2 20.4 14.2 15.2 18 9.5Z" fill="rgba(156, 240, 212, 0.85)"/>
+          <path d="M18 10C16 15.4 14.4 20.6 14 25.4" stroke="#0c2827" stroke-width="1.3" stroke-linecap="round" opacity="0.72"/>
+        </svg>
+        <div class="brand-copy">
+          <h1 class="brand-name">BreathFlow</h1>
+          <p class="brand-tagline">Nhịp thở thư giãn</p>
+        </div>
+      </div>
+
+      <button
+        id="soundToggle"
+        class="sound-toggle"
+        type="button"
+        aria-pressed="true"
+        aria-label="Bật hoặc tắt âm thanh chuyển giai đoạn"
+      >
+        <svg class="icon-sound icon-sound-on" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M11 5L6.5 9H3.5C2.95 9 2.5 9.45 2.5 10V14C2.5 14.55 2.95 15 3.5 15H6.5L11 19V5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M15.4 8.6C16.8 10 16.8 14 15.4 15.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M18.4 5.8C21.3 8.7 21.3 15.3 18.4 18.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="icon-sound icon-sound-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M11 5L6.5 9H3.5C2.95 9 2.5 9.45 2.5 10V14C2.5 14.55 2.95 15 3.5 15H6.5L11 19V5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M16 9.5L21 14.5M21 9.5L16 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span id="soundToggleText" class="sound-label">Âm thanh</span>
+      </button>
+    </header>
+
+    <main class="breathing-stage">
+      <div id="orbContainer" class="orb-container" data-status="idle" data-phase="inhale">
+        <div id="orbHaloOuter" class="orb-layer orb-halo-outer" aria-hidden="true"></div>
+        <div id="orbHaloMid" class="orb-layer orb-halo-mid" aria-hidden="true"></div>
+
+        <!-- Lớp cánh ánh sáng lấy cảm hứng từ tán lá mềm -->
+        <svg id="orbPetals" class="orb-layer orb-petals" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+          <circle cx="160" cy="160" r="108" stroke="rgba(156, 240, 212, 0.2)" stroke-width="1.2" stroke-dasharray="6 10"/>
+          <ellipse cx="160" cy="160" rx="116" ry="86" stroke="rgba(126, 232, 200, 0.22)" stroke-width="1.1"/>
+          <ellipse cx="160" cy="160" rx="116" ry="86" transform="rotate(60 160 160)" stroke="rgba(164, 152, 240, 0.18)" stroke-width="1.1"/>
+          <ellipse cx="160" cy="160" rx="116" ry="86" transform="rotate(120 160 160)" stroke="rgba(104, 218, 212, 0.2)" stroke-width="1.1"/>
+          <circle cx="160" cy="52" r="2.6" fill="rgba(182, 248, 224, 0.55)"/>
+          <circle cx="253" cy="214" r="2.4" fill="rgba(176, 168, 246, 0.45)"/>
+          <circle cx="67" cy="214" r="2.4" fill="rgba(130, 236, 216, 0.5)"/>
+        </svg>
+
+        <div id="orbCore" class="orb-layer orb-core" aria-hidden="true">
+          <span class="orb-sheen"></span>
+          <span class="orb-tint orb-tint-exhale"></span>
+        </div>
+
+        <!-- Vòng tiến trình mảnh hỗ trợ quan sát rõ ràng kể cả khi bật giảm chuyển động -->
+        <svg class="orb-progress-ring" viewBox="0 0 280 280" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#c3fbe7"/>
+              <stop offset="50%" stop-color="#58dbb4"/>
+              <stop offset="100%" stop-color="#9e95f2"/>
+            </linearGradient>
+          </defs>
+          <circle class="progress-track" cx="140" cy="140" r="128"/>
+          <circle id="orbProgressCircle" class="progress-indicator" cx="140" cy="140" r="128"/>
+        </svg>
+
+        <div class="orb-readout">
+          <span id="phaseLabel" class="phase-label" aria-live="polite">Sẵn sàng</span>
+          <span id="countdownValue" class="countdown-value">4</span>
+          <span id="statusHint" class="status-hint">Nhấn Bắt đầu để thư giãn</span>
+        </div>
+      </div>
+    </main>
+
+    <section class="controls-dock" aria-label="Điều khiển nhịp thở">
+      <div class="action-row">
+        <button id="primaryBtn" class="primary-btn" type="button">
+          <svg class="btn-icon btn-icon-play" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M8 5.5L18.5 12L8 18.5V5.5Z" fill="currentColor"/>
+          </svg>
+          <svg class="btn-icon btn-icon-pause" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="6.5" y="5" width="4" height="14" rx="1.4" fill="currentColor"/>
+            <rect x="13.5" y="5" width="4" height="14" rx="1.4" fill="currentColor"/>
+          </svg>
+          <span id="primaryBtnText">Bắt đầu</span>
+        </button>
+      </div>
+
+      <div class="sliders-grid">
+        <div class="duration-control">
+          <div class="duration-header">
+            <label for="inhaleSlider" class="duration-label">
+              <span class="phase-dot phase-dot-inhale" aria-hidden="true"></span>
+              Hít vào
+            </label>
+            <output id="inhaleValue" class="duration-value" for="inhaleSlider">4 giây</output>
+          </div>
+          <div class="slider-row">
+            <button id="inhaleDec" class="step-btn" type="button" aria-label="Giảm thời gian hít vào">−</button>
+            <input
+              id="inhaleSlider"
+              class="duration-slider"
+              type="range"
+              min="2"
+              max="12"
+              step="1"
+              value="4"
+              aria-label="Thời gian hít vào tính bằng giây"
+            >
+            <button id="inhaleInc" class="step-btn" type="button" aria-label="Tăng thời gian hít vào">+</button>
+          </div>
+        </div>
+
+        <div class="duration-control">
+          <div class="duration-header">
+            <label for="exhaleSlider" class="duration-label">
+              <span class="phase-dot phase-dot-exhale" aria-hidden="true"></span>
+              Thở ra
+            </label>
+            <output id="exhaleValue" class="duration-value" for="exhaleSlider">6 giây</output>
+          </div>
+          <div class="slider-row">
+            <button id="exhaleDec" class="step-btn" type="button" aria-label="Giảm thời gian thở ra">−</button>
+            <input
+              id="exhaleSlider"
+              class="duration-slider"
+              type="range"
+              min="2"
+              max="12"
+              step="1"
+              value="6"
+              aria-label="Thời gian thở ra tính bằng giây"
+            >
+            <button id="exhaleInc" class="step-btn" type="button" aria-label="Tăng thời gian thở ra">+</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
